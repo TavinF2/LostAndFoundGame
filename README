@@ -1,0 +1,118 @@
+Lost & Found is a text-based Unity 2D game where the player operates a lost-and-found counter. Customers describe their missing belongings without directly naming them. The player uses AI-assisted item rankings, item descriptions and additional clues to determine which item belongs to each customer.
+
+Requirements
+
+Unity 6
+
+Ollama
+
+nomic-embed-text
+
+Newtonsoft JSON
+
+TextMeshPro
+
+
+
+
+Installation and Setup
+
+Clone or download this GitHub repository.
+
+Install Ollama from https://ollama.com/download.
+
+Open Command Prompt and enter the following command:
+
+ollama pull nomic-embed-text
+
+Ensure Ollama is running.
+
+Open the project through Unity Hub using Unity 6.
+
+Allow Unity to import the required packages.
+
+Open the LostAndFound scene in Assets/Scenes.
+
+Press Play.
+
+The project communicates with Ollama locally using:
+
+http://localhost:11434/api/embed
+
+No API key is required.
+
+How to Play
+
+Read the customer's initial clue.
+
+Examine the ranked list of shelf items.
+
+Select an item to inspect its description.
+
+Request a second clue if necessary.
+
+Select and return the item you believe is correct.
+
+Review the results and ranking comparison.
+
+Continue until all five customers have been served.
+
+Scoring
+
+Correct return without an additional clue: 100 points.
+
+Correct return with an additional clue: 75 points.
+
+Incorrect return: 0 points.
+
+
+AI Implementation
+
+The project uses Ollama and the pretrained nomic-embed-text model to generate text embeddings.
+
+At the beginning of the game, embeddings are generated for all shelf item descriptions and cached in memory.
+
+Customer clues are converted into embeddings and compared against the stored item embeddings using cosine similarity. The items are then ranked from highest to lowest similarity.
+
+When the player requests a second clue, both clues are combined into a new query. A new embedding is generated, and the similarity rankings are recalculated.
+
+The results screen displays the original and updated rankings to demonstrate how additional information affects semantic retrieval.
+
+The correct item ID is only used to validate the player's selection and does not influence the AI-generated rankings.
+
+Dataset
+
+The custom dataset contains 10 shelf items and 5 customers.
+
+Each item contains a unique ID, name and description. Each customer contains an initial clue, an additional clue and the correct item ID.
+
+The dataset is stored in a Unity ScriptableObject located in:
+
+Assets/Data/LostAndFoundDatabase.asset
+
+Several items intentionally share similar characteristics to create ambiguous customer requests.
+
+
+Model, Data and Asset Sources
+
+Ollama: https://ollama.com/
+
+Nomic Embed Text: https://ollama.com/library/nomic-embed-text
+
+Ollama Embedding API: https://docs.ollama.com/api/embed
+
+Unity: https://unity.com/
+
+Item descriptions and customer clues were created specifically for this project with AI-assisted drafting.
+
+The interface was constructed using Unity's built-in UI components and TextMeshPro.
+
+
+Limitations
+
+Similarity scores represent semantic similarity rather than the probability of an item being correct.
+
+The highest-ranked item is not guaranteed to be the correct match. Additional clues may improve the rankings, leave them unchanged or produce unexpected results.
+
+
+
