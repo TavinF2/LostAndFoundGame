@@ -1,0 +1,39 @@
+# Lost & Found – Dataset
+
+The following dataset was created specifically for the game. Similar items were deliberately included to create ambiguity during embedding-based retrieval.
+
+## Shelf Items
+
+| ID | Item | Description |
+|---|---|---|
+| 0 | Headphones | Black over-ear headphones with padded ear cups and an adjustable headband. |
+| 1 | Wireless Earbuds | Small black wireless earpieces stored inside a portable charging case. |
+| 2 | Portable Speaker | Black portable Bluetooth speaker used to play music aloud. |
+| 3 | Wallet | Brown leather wallet with compartments for cash and bank cards. |
+| 4 | Cardholder | Slim black cardholder used to store identification and bank cards. |
+| 5 | Umbrella | Blue collapsible umbrella with a curved handle used for protection from rain. |
+| 6 | Raincoat | Blue waterproof jacket with a hood used to stay dry in rainy weather. |
+| 7 | Water Bottle | Silver metal reusable bottle used to carry drinking water. |
+| 8 | Thermos | Silver insulated container used to keep drinks hot with a removable cup lid. |
+| 9 | Notebook | Small hardcover book containing blank lined pages for writing notes. |
+
+## Customer Requests
+
+| Customer | Initial Clue | Additional Clue | Correct Item ID |
+|---|---|---|---|
+| Alex | I lost something black that I use to listen to music. | It fits inside a small charging case. | 1 |
+| Sam | I lost something that I use to carry my bank cards. | It's made of brown leather and has space for cash. | 3 |
+| Jordan | I lost something blue that helps me stay dry. | I hold it above my head when it rains. | 5 |
+| Taylor | I lost a silver container that I use for my drinks. | It keeps my coffee hot and the lid doubles as a cup. | 8 |
+| Charlie | I lost something that I use to write down my thoughts. | It has a hard cover and lots of lined pages. | 9 |
+
+## Intended Ambiguity
+
+- Headphones, wireless earbuds and portable speakers share similar functions.
+- Wallets and cardholders both store bank cards.
+- Umbrellas and raincoats provide protection from rain.
+- Water bottles and thermoses are both beverage containers.
+
+These similarities allow the player to investigate multiple plausible candidates before requesting additional information.
+
+All text embeddings and similarity rankings are generated at runtime using Ollama. No similarity scores are predetermined in the dataset.
