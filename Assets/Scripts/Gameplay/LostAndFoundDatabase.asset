@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e7c7433a4e3ebe48b1760eea2391300, type: 3}
+  m_Name: LostAndFoundDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::LostAndFoundDatabase
+  items:
+  - itemID: 0
+    itemName: Headphones
+    description: Black over-ear headphones with padded ear cups and an adjustable headband.
+  - itemID: 1
+    itemName: Wireless Earbuds
+    description: Small black wireless earpieces stored inside a portable charging case.
+  - itemID: 2
+    itemName: Portable Speaker
+    description: Black portable Bluetooth speaker used to play music aloud.
+  - itemID: 3
+    itemName: Wallet
+    description: Brown leather wallet with compartments for cash and bank cards.
+  - itemID: 4
+    itemName: Cardholder
+    description: Slim black cardholder used to store identification and bank cards.
+  - itemID: 5
+    itemName: Umbrella
+    description: Blue collapsible umbrella with a curved handle used for protection from rain.
+  - itemID: 6
+    itemName: Raincoat
+    description: Blue waterproof jacket with a hood used to stay dry in rainy weather.
+  - itemID: 7
+    itemName: Water Bottle
+    description: Silver metal reusable bottle used to carry drinking water.
+  - itemID: 8
+    itemName: Thermos
+    description: Silver insulated container used to keep drinks hot with a removable cup lid.
+  - itemID: 9
+    itemName: Notebook
+    description: Small hardcover book containing blank lined pages for writing notes.
+  customers:
+  - customerName: Alex
+    firstClue: '"I lost something black that I use to listen to music."'
+    secondClue: '"It fits inside a small charging case."'
+    correctItemID: 1
+  - customerName: Sam
+    firstClue: '"I lost something that I use to carry my bank cards."'
+    secondClue: '"It''s made of brown leather and has space for cash."'
+    correctItemID: 3
+  - customerName: Jordan
+    firstClue: '"I lost something blue that helps me stay dry."'
+    secondClue: '"I hold it above my head when it rains."'
+    correctItemID: 5
+  - customerName: Taylor
+    firstClue: '"I lost a silver container that I use for my drinks."'
+    secondClue: '"It keeps my coffee hot and the lid doubles as a cup."'
+    correctItemID: 8
+  - customerName: Charlie
+    firstClue: '"I lost something that I use to write down my thoughts."'
+    secondClue: '"It has a hard cover and lots of lined pages."'
+    correctItemID: 9
